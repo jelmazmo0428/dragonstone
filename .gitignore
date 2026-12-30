@@ -1,0 +1,14 @@
+.DS_Store
+Library/
+Temp/
+Logs/
+UserSettings/
+Media/
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.mov
+
+# Bundled offline player contains the local audio
+/index.html
